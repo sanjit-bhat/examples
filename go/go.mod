@@ -1,8 +1,6 @@
 module github.com/sanjit-bhat/examples/go
 
-go 1.22
-
-toolchain go1.24.4
+go 1.27
 
 require (
 	github.com/google/go-cmp v0.5.9
